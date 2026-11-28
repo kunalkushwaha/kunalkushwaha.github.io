@@ -7,7 +7,7 @@
 - Tags: agents, Claude Code, developer tools, WebKit, terminal, shoji, building
 - Canonical: https://kunalkushwaha.github.io/2026/11/28/agent-needs-eyes-not-another-chrome/
 
-![](https://kunalkushwaha.github.io/2026/11/28/agent-needs-eyes-not-another-chrome/hero.png)
+![One page, two readers: me in the terminal, my agent through shoji ctl.](https://kunalkushwaha.github.io/2026/11/28/agent-needs-eyes-not-another-chrome/hero.png)
 
 Three weeks ago, Claude Code [moved my editor into the terminal](https://kunalkushwaha.github.io/2026/11/05/claude-code-picked-neovim/). One piece of VS Code was still missing: a browser.
 
