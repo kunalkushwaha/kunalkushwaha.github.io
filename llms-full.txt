@@ -44,7 +44,7 @@ Tags: agents, Claude Code, developer tools, WebKit, terminal, shoji, building
 
 > I wanted my HTML decks and SVG diagrams in the terminal, and my coding agents needed to see the pages they build. shoji puts the WebKit already in macOS inside the terminal: 77 MB instead of 267 MB for headless Chrome, and agents test their own work from the shell.
 
-![A pencil sketch of a developer and a small robot at one desk, facing one monitor. On the left, a terminal runs shoji with a live Account settings page: Full name filled in as Ada Lovelace, and a Save button. On the right, the agent's terminal runs shoji ctl snapshot, fill, click and errors, reporting zero exceptions, console errors and failed requests. A hand-drawn panel compares shoji on WebKit, 77 MB on a tiny page, 4 processes and about 1 MB on disk, with headless Chrome, 267 MB, 12 processes and 1.5 GB. Notes below: see your HTML, SVG and diagrams in the terminal; agents can read, click, type and check for errors; lightweight, real WebKit, not another Chrome.](https://kunalkushwaha.github.io/2026/11/28/agent-needs-eyes-not-another-chrome/hero.png)
+![](https://kunalkushwaha.github.io/2026/11/28/agent-needs-eyes-not-another-chrome/hero.png)
 
 Three weeks ago, Claude Code [moved my editor into the terminal](https://kunalkushwaha.github.io/2026/11/05/claude-code-picked-neovim/). One piece of VS Code was still missing: a browser.
 
