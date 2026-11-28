@@ -15,6 +15,7 @@ Every post below links to a plain Markdown copy. The HTML version lives at the s
 
 ## Posts
 
+- [Your Agent Needs Eyes, Not Another Chrome](https://kunalkushwaha.github.io/2026/11/28/agent-needs-eyes-not-another-chrome/index.md): 2026-11-28. I wanted my HTML decks and SVG diagrams in the terminal, and my coding agents needed to see the pages they build. shoji puts the WebKit already in macOS inside the terminal: 77 MB instead of 267 MB for headless Chrome, and agents test their own work from the shell.
 - [AI Can Know. We Still Decide.](https://kunalkushwaha.github.io/2026/11/19/ai-can-know-we-still-decide/index.md): 2026-11-19. Every leader building with AI faces the same question: what should humans do, and what should AI do? At the Haas Alumni Gathering in Tokyo, Dr. Homa Bahrami offered a clear answer: hand AI the knowledge work, keep the relationships, and own the decisions.
 - [Keep the Agent's Packets Out of the Host Kernel](https://kunalkushwaha.github.io/2026/11/09/keep-agent-packets-out-of-host-kernel/index.md): 2026-11-09. Autonomous agents with shell access have superpowers, and a big attack surface. What this week's Firecracker escape shows about VM boundaries, and how to set one that holds for tomorrow's bug.
 - [Before I Trust an Agent, I Try to Break Its Box](https://kunalkushwaha.github.io/2026/11/06/before-i-trust-an-agent/index.md): 2026-11-06. Koala gives every agent its own room. A room is only a claim until something hostile tries the door. This is how I test the boundary from the inside, what broke, and what I have not tested yet.

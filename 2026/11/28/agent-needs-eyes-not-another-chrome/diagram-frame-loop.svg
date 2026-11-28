@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" role="img" aria-labelledby="t d"><title id="t">How shoji draws a page in the terminal</title><desc id="d">A WebKit view lives in an off-screen window that WebKit treats as visible. When the page changes, shoji takes a snapshot in about 3 ms and hands the raw pixels to Ghostty through shared memory or a temp file in under 2 ms, with no encoding. Only the rows that changed are rewritten: about 24 of 1512 rows per keystroke. Mouse and keys travel back and become real events for the page. An idle static page costs 0.9% of one core, an animated page runs at 30 fps on 34% of one core, and a change appears in about 0.1 s.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#596579" stroke-width="1.8" stroke-linecap="round"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#c0441f" stroke-width="1.8" stroke-linecap="round"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#2f7f6f" stroke-width="1.8" stroke-linecap="round"/></marker></defs>
+<rect width="960" height="530" rx="22" fill="#f5f7fa"/>
+<text x="36" y="46" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#596579" text-anchor="start" letter-spacing="1.8">HOW A PAGE GETS INTO THE TERMINAL</text>
+<rect x="36" y="96" width="196" height="120" rx="14" fill="#fff" stroke="#d4dce6" stroke-width="2"/>
+<text x="134" y="128" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#253247" text-anchor="middle" >WebKit view</text>
+<text x="134" y="154" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#596579" text-anchor="middle" >off-screen, kept live</text>
+<text x="134" y="176" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#596579" text-anchor="middle" >(WebKit thinks it is visible)</text>
+<line x1="236" y1="156" x2="260" y2="156" stroke="#2f7f6f" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="266" y="96" width="196" height="120" rx="14" fill="#fff" stroke="#d4dce6" stroke-width="2"/>
+<text x="364" y="128" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#253247" text-anchor="middle" >Snapshot</text>
+<text x="364" y="154" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#596579" text-anchor="middle" >only when the page changes</text>
+<text x="364" y="176" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#c0441f" text-anchor="middle" >≈ 3 ms</text>
+<line x1="466" y1="156" x2="490" y2="156" stroke="#2f7f6f" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="496" y="96" width="196" height="120" rx="14" fill="#fff" stroke="#d4dce6" stroke-width="2"/>
+<text x="594" y="128" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#253247" text-anchor="middle" >Raw pixels</text>
+<text x="594" y="154" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#596579" text-anchor="middle" >shared memory or temp file</text>
+<text x="594" y="176" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#c0441f" text-anchor="middle" >&lt; 2 ms, no encoding</text>
+<line x1="696" y1="156" x2="720" y2="156" stroke="#2f7f6f" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="728" y="96" width="196" height="120" rx="14" fill="#edf4ef" stroke="#c6d9cb" stroke-width="2"/>
+<text x="826" y="128" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#2f7f6f" text-anchor="middle" >Ghostty</text>
+<text x="826" y="154" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#596579" text-anchor="middle" >kitty graphics image</text>
+<text x="826" y="176" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#596579" text-anchor="middle" >only changed rows rewritten</text>
+<path d="M826 220 V262 H134 V222" fill="none" stroke="#c0441f" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+<text x="480" y="284" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600" fill="#c0441f" text-anchor="middle" >mouse and keys travel back and become real events for the page</text>
+<text x="36" y="338" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#253247" text-anchor="start" >One keystroke:</text>
+<rect x="36" y="354" width="888" height="46" rx="8" fill="#fff" stroke="#d4dce6" stroke-width="2"/>
+<rect x="42" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="56" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="70" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="84" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="98" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="112" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="126" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="140" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="154" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="168" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="182" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="196" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="210" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="224" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="238" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="252" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="266" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="280" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="294" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="308" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="322" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="336" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="350" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="364" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="378" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="392" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="406" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="420" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="434" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="448" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="462" y="362" width="10" height="30" rx="2" fill="#2f7f6f"/>
+<rect x="476" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="490" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="504" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="518" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="532" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="546" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="560" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="574" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="588" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="602" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="616" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="630" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="644" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="658" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="672" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="686" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="700" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="714" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="728" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="742" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="756" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="770" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="784" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="798" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="812" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="826" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="840" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="854" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="868" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="882" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="896" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<rect x="910" y="362" width="10" height="30" rx="2" fill="#e6ebf1"/>
+<text x="36" y="424" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="500" fill="#596579" text-anchor="start" >24 of 1512 rows are sent; the rest of the image stays where it is.</text>
+<text x="36" y="474" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800" fill="#2f7f6f" text-anchor="start" >0.9%</text>
+<text x="36" y="496" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#596579" text-anchor="start" >of one core, idle static page</text>
+<text x="336" y="474" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800" fill="#2f7f6f" text-anchor="start" >30 fps</text>
+<text x="336" y="496" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#596579" text-anchor="start" >animated page, 34% of one core</text>
+<text x="636" y="474" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800" fill="#2f7f6f" text-anchor="start" >≈ 0.1 s</text>
+<text x="636" y="496" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#596579" text-anchor="start" >until a change appears</text>
+</svg>

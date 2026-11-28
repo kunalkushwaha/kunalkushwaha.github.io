@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-labelledby="t d"><title id="t">The agent checks its own work</title><desc id="d">With shoji ctl, the agent runs a loop: change the code, open the page, use it like a user with snapshot, fill and click, then check errors for exceptions, console errors and failed requests. It fixes what it finds and repeats until the page is clean. I review the result.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#596579" stroke-width="1.8" stroke-linecap="round"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#c0441f" stroke-width="1.8" stroke-linecap="round"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#2f7f6f" stroke-width="1.8" stroke-linecap="round"/></marker></defs>
+<rect width="960" height="470" rx="22" fill="#f5f7fa"/>
+<text x="36" y="46" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#596579" text-anchor="start" letter-spacing="1.8">THE AGENT CHECKS ITS OWN WORK</text>
+<rect x="36" y="70" width="620" height="330" rx="18" fill="#edf4ef" stroke="#c6d9cb" stroke-width="2"/>
+<text x="58" y="100" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#253247" text-anchor="start" >The agent, with shoji ctl</text>
+<rect x="70" y="130" width="250" height="68" rx="12" fill="#fff" stroke="#d4dce6" stroke-width="2"/>
+<text x="195" y="169" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#253247" text-anchor="middle" >Change the code</text>
+<rect x="370" y="130" width="250" height="68" rx="12" fill="#fff" stroke="#d4dce6" stroke-width="2"/>
+<text x="495" y="158" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#253247" text-anchor="middle" >Open the page</text>
+<text x="495" y="180" font-family="SF Mono,Menlo,monospace" font-size="12" fill="#596579" text-anchor="middle">ctl open ./index.html</text>
+<rect x="370" y="280" width="250" height="68" rx="12" fill="#fff" stroke="#d4dce6" stroke-width="2"/>
+<text x="495" y="308" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#253247" text-anchor="middle" >Use it like a user</text>
+<text x="495" y="330" font-family="SF Mono,Menlo,monospace" font-size="12" fill="#596579" text-anchor="middle">ctl snapshot · fill · click</text>
+<rect x="70" y="280" width="250" height="68" rx="12" fill="#fff" stroke="#c0441f" stroke-width="2.5"/>
+<text x="195" y="308" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#c0441f" text-anchor="middle" >Check errors</text>
+<text x="195" y="330" font-family="SF Mono,Menlo,monospace" font-size="12" fill="#596579" text-anchor="middle">ctl errors</text>
+<line x1="322" y1="164" x2="366" y2="164" stroke="#2f7f6f" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="495" y1="200" x2="495" y2="276" stroke="#2f7f6f" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="368" y1="314" x2="324" y2="314" stroke="#2f7f6f" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="195" y1="278" x2="195" y2="202" stroke="#2f7f6f" stroke-width="2" marker-end="url(#ag)"/>
+<text x="150" y="240" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#2f7f6f" text-anchor="end" >fix</text>
+<text x="346" y="248" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600" fill="#2f7f6f" text-anchor="middle" >repeat until clean</text>
+<rect x="704" y="150" width="220" height="170" rx="18" fill="#fff" stroke="#253247" stroke-width="2.5"/>
+<text x="814" y="190" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#253247" text-anchor="middle" >Me</text>
+<text x="814" y="236" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600" fill="#596579" text-anchor="middle" >I review the result</text>
+<line x1="658" y1="236" x2="700" y2="236" stroke="#596579" stroke-width="2" marker-end="url(#a)"/>
+<text x="480" y="436" font-family="Inter,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#253247" text-anchor="middle" >No screen coordinates, no CSS selectors, no thousand-line HTML dump: short ids and one errors command.</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="t d"><title id="t">One page, two readers</title><desc id="d">The same live page has two readers. I see pixels: the page drawn in Ghostty, live, with scroll, click and typing. The agent reads text: shoji ctl snapshot lists what is on screen with short ids, like a textbox e2 and a button e6, and shoji ctl errors lists exceptions, console errors and failed requests. Both act on the same page.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#596579" stroke-width="1.8" stroke-linecap="round"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#c0441f" stroke-width="1.8" stroke-linecap="round"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#2f7f6f" stroke-width="1.8" stroke-linecap="round"/></marker></defs>
+<rect width="960" height="520" rx="22" fill="#f5f7fa"/>
+<text x="36" y="46" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#596579" text-anchor="start" letter-spacing="1.8">ONE PAGE, TWO READERS</text>
+<rect x="370" y="150" width="220" height="230" rx="14" fill="#fff" stroke="#253247" stroke-width="2.5"/>
+<text x="480" y="178" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#253247" text-anchor="middle" >The live page</text>
+<rect x="392" y="196" width="176" height="18" rx="4" fill="#e9eef4"/>
+<rect x="392" y="226" width="120" height="10" rx="3" fill="#d4dce6"/><rect x="392" y="246" width="176" height="24" rx="5" fill="#fff" stroke="#b8c4d3" stroke-width="1.5"/><rect x="392" y="282" width="176" height="24" rx="5" fill="#fff" stroke="#b8c4d3" stroke-width="1.5"/><rect x="468" y="320" width="100" height="30" rx="7" fill="#2f7f6f"/>
+<text x="518" y="340" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" >Save</text>
+<text x="480" y="404" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="500" fill="#596579" text-anchor="middle" >one WebKit page</text>
+<rect x="36" y="96" width="290" height="360" rx="18" fill="#fff" stroke="#d4dce6" stroke-width="2"/>
+<text x="58" y="126" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#253247" text-anchor="start" >I see pixels</text>
+<rect x="58" y="146" width="246" height="150" rx="10" fill="#1f2633" stroke="#1f2633" stroke-width="2"/>
+<circle cx="74" cy="160" r="4" fill="#e06c5a"/><circle cx="88" cy="160" r="4" fill="#e3b341"/><circle cx="102" cy="160" r="4" fill="#5fb36d"/>
+<rect x="70" y="174" width="222" height="110" rx="6" fill="#fff"/><rect x="82" y="186" width="110" height="9" rx="3" fill="#d4dce6"/><rect x="82" y="204" width="198" height="16" rx="4" fill="#fff" stroke="#b8c4d3"/><rect x="82" y="228" width="198" height="16" rx="4" fill="#fff" stroke="#b8c4d3"/><rect x="214" y="254" width="66" height="20" rx="5" fill="#2f7f6f"/>
+<text x="58" y="326" font-family="Inter,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#596579" text-anchor="start" >•  drawn live in Ghostty</text>
+<text x="58" y="352" font-family="Inter,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#596579" text-anchor="start" >•  scroll, click, type</text>
+<text x="58" y="378" font-family="Inter,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#596579" text-anchor="start" >•  in a pane or a Neovim window</text>
+<rect x="634" y="96" width="290" height="360" rx="18" fill="#edf4ef" stroke="#c6d9cb" stroke-width="2"/>
+<text x="656" y="126" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#253247" text-anchor="start" >The agent reads text</text>
+<rect x="656" y="146" width="246" height="150" rx="10" fill="#1f2633" stroke="#1f2633" stroke-width="2"/>
+<text x="670" y="172" font-family="SF Mono,Menlo,monospace" font-size="12" fill="#9fb3c8">$ shoji ctl snapshot</text>
+<text x="670" y="193" font-family="SF Mono,Menlo,monospace" font-size="12" fill="#e8edf3">heading "Settings" [e1]</text>
+<text x="670" y="214" font-family="SF Mono,Menlo,monospace" font-size="12" fill="#e8edf3">textbox "Full name" [e2]</text>
+<text x="670" y="235" font-family="SF Mono,Menlo,monospace" font-size="12" fill="#8fd3b6">button "Save" [e6]</text>
+<text x="670" y="256" font-family="SF Mono,Menlo,monospace" font-size="12" fill="#9fb3c8">$ shoji ctl errors</text>
+<text x="670" y="277" font-family="SF Mono,Menlo,monospace" font-size="12" fill="#f0a08c">GET /api/user  500</text>
+<text x="656" y="326" font-family="Inter,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#596579" text-anchor="start" >•  short ids to act on</text>
+<text x="656" y="352" font-family="Inter,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#596579" text-anchor="start" >•  every error in one command</text>
+<text x="656" y="378" font-family="Inter,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#596579" text-anchor="start" >•  no screenshot to parse</text>
+<line x1="330" y1="265" x2="362" y2="265" stroke="#596579" stroke-width="2" marker-end="url(#a)"/>
+<line x1="630" y1="265" x2="598" y2="265" stroke="#2f7f6f" stroke-width="2" marker-end="url(#ag)"/>
+<text x="480" y="488" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600" fill="#253247" text-anchor="middle" >Both act on the same page, so the agent drives what I am looking at.</text>
+</svg>
