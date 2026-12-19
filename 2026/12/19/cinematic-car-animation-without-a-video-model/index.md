@@ -15,7 +15,9 @@ I sent Claude Code (running Claude Fable 5.2) a link to Red Bull's ["Rally Drive
 
 > The AI didn't make the video. It wrote the program that makes the video.
 
-About 6,000 lines of JavaScript and Python. In July I wrote about [vsim](https://kunalkushwaha.github.io/2026/07/08/deterministic-video-ai-writes-the-screenplay/), where the AI writes a screenplay and a deterministic renderer draws the frames. This is the same idea pushed much further, from explainer animations to a mountain road.
+About 6,000 lines of JavaScript and Python. A video model goes from prompt to pixels. This went from prompt to code to a deterministic renderer to pixels. The extra steps are the point: once the generator exists, the output is controllable, reproducible and editable, one change at a time.
+
+In July I wrote about [vsim](https://kunalkushwaha.github.io/2026/07/08/deterministic-video-ai-writes-the-screenplay/), where the AI writes a screenplay and a deterministic renderer draws the frames. This is the same idea pushed much further, from explainer animations to a mountain road.
 
 One calibration first: this is a good racing-game cinematic, not live action.
 
@@ -70,7 +72,7 @@ for (let i = 0; i < spp; i++) {                         // spp = 32
 film.present();   // bloom, grade, lens distortion, grain
 ```
 
-Real motion blur, and clean edges with no anti-aliasing pass. It's affordable because the scene runs in real time to begin with: 516 frames × 32 = 16,512 renders in 82 seconds.
+Real motion blur, and clean edges with no anti-aliasing pass. It's affordable because the scene runs in real time to begin with: 516 frames × 32 = 16,512 renders in 82 seconds, on one Mac with an Apple M5 Pro.
 
 **Structure, not shading tricks.** The first forest was instanced blobs with clever leaf shading. An hour of shader work didn't make a ball look like a tree. When I asked for a better forest, the agent built plants the way plants are built: trunk, limbs and twigs carrying small cards of leaves drawn on a canvas. About 6 million leaf cards, and the render went from 51 s to 63 s.
 
@@ -81,6 +83,8 @@ Real motion blur, and clean edges with no anti-aliasing pass. It's affordable be
 **The car is code too.** About 2,550 lines of Python in headless Blender: 22 cross-sections make the body, and the livery is painted as a function of 3D position so stripes line up across panels. The design and the sponsor names are invented. The rival car is the same script with a different row in a settings table.
 
 ![The car as plain grey with its real mesh edges.](https://kunalkushwaha.github.io/2026/12/19/cinematic-car-animation-without-a-video-model/car_clay_wire_rear34.png)
+
+![The same script's cars in shot 2, drifting through a bend between slopes of pampas grass.](https://kunalkushwaha.github.io/2026/12/19/cinematic-car-animation-without-a-video-model/p2_final_drift_first_bend.jpg)
 
 ## The bug stills couldn't catch
 
@@ -106,7 +110,7 @@ Stills don't verify motion. For anything that moves, run the fixed-camera test, 
 
 Six messages. A link and "this grade, in three.js". "Blender is on this computer, download what you need." "The car is good, can the forest be better?" "The trees are shaking. Do trees move that fast?" Then a question about a close-up near Fuji, and "go with your plan."
 
-My input mattered in two places: taste, and watching playback the agent had told me it hadn't watched.
+I didn't disappear from the work; I worked at a different level. I chose the reference. I judged what looked wrong, like the ball trees. I decided which flaws could ship (the list below). And I watched the playback the agent had told me it hadn't watched.
 
 > Read what the agent says it did not check, and check that part yourself.
 
@@ -124,6 +128,8 @@ My input mattered in two places: taste, and watching playback the agent had told
 3. Get two commands working first: render a still at a given time, and render the whole shot to mp4. Everything after is a loop over those two.
 4. Build real terrain, light and motion before the look. The first full-motion test ran 67 minutes in, with ball trees and a box for a car.
 
-Everything here is free: three.js, a browser with WebGPU, Python, Blender, ffmpeg, OpenStreetMap, open elevation data and Poly Haven.
+The software is free: three.js, a browser with WebGPU, Python, Blender, ffmpeg, OpenStreetMap, open elevation data and Poly Haven. The real costs were one evening of my time, the Claude Code usage, and the Mac it all ran on.
+
+The pattern isn't about cars. Ask the model for the system that makes the output, not the output. It works for data visualisations, simulations and slides as well as video.
 
 *Credits: road centrelines © OpenStreetMap contributors (ODbL). Elevation and aerial photos: 国土地理院 / GSI Japan; far-field elevation: Mapzen / AWS Terrain Tiles. Sky and ground textures: Poly Haven (CC0). The cars, liveries and sponsor names are original; no real make or brand is depicted. The reference film is linked for comparison only, and no footage from it is used.*
