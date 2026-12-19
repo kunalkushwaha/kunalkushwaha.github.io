@@ -81,23 +81,13 @@ The cost is the flip side: only what someone builds is on screen. No clouds, no 
 
 ## How it works
 
-| Stage | What happens | Tools |
-|---|---|---|
-| Analyse | Contact sheets of the reference, and a list of what makes its look | ffmpeg |
-| World | Terrain at three scales and the road line, from real map data | Python |
-| Assets | Car model, leaf and grass textures, all generated | Blender (headless), canvas |
-| Motion | Car and camera for every instant of the shot | JavaScript |
-| Render | Each frame is the average of 32 renders | three.js r187, WebGPU, headless browser |
-
 **Real data for the big shapes.** The mountains and roads are never invented: OpenStreetMap roads, GSI Japan's 5 m lidar near the road, aerial photos for ground colour. They cost almost nothing and were never wrong. Every later problem was in something invented.
 
 Real data also lets you pick a shot by arithmetic. The agent printed the road's compass heading every 40 m next to the bearing of Fuji's summit, 251°. The first stretch it built headed 300–350°, so Fuji would be in frame for about two seconds per hairpin. A stretch 300 m further up heads 269–278°, which puts the mountain just left of straight ahead. A line-of-sight test confirmed nothing blocks it, and the site was rebuilt around that stretch.
 
 ![The stretch used for shot 2, marked in metres along the road. The blue line points at Fuji's summit. Aerial photo: 国土地理院 / GSI Japan.](https://kunalkushwaha.github.io/2026/12/19/cinematic-car-animation-without-a-video-model/fuji_site_upper_road_map.jpg)
 
-**Motion as a function of time.** The car isn't a physics simulation. It follows the road with a speed limit from curvature and a springy slip angle, and everything else (counter-steer, body roll, brake lights, smoke) falls out of those. The whole run is computed once and stored, so the car's state at any instant is a lookup. The camera is a pre-simulated spring rig steered by a keyframe table: metres behind, height, lens angle, pan.
-
-**32 renders per frame.** This is most of the film look:
+**32 renders per frame.** The car and camera aren't simulated live: their whole run is computed once along the road, so their position at any instant is a lookup. That makes this loop possible, and it's most of the film look:
 
 ```js
 for (let i = 0; i < spp; i++) {                         // spp = 32
@@ -145,9 +135,13 @@ Stills don't verify motion. For anything that moves, run the fixed-camera test, 
 
 ## What I actually did
 
-Six messages. A link and "this grade, in three.js". "Blender is on this computer, download what you need." "The car is good, can the forest be better?" "The trees are shaking. Do trees move that fast?" Then a question about a close-up near Fuji, and "go with your plan."
+The agent wrote the code. The engineering decisions, and the responsibility for the result, stayed with me:
 
-I didn't disappear from the work; I worked at a different level. I chose the reference. I judged what looked wrong, like the ball trees. I decided which flaws could ship (the list below). And I watched the playback the agent had told me it hadn't watched.
+- **The standard.** I chose a live-action reference and held every frame to it. That's why the forest was rebuilt from its structure instead of shaded harder.
+- **The boundaries.** Which tools the agent could use, and what it was allowed to download.
+- **The verification.** The agent's checks were stills and numbers, and it said so. I treated that as a gap, not a footnote: I played the video, and that caught the wind bug.
+- **The go/no-go.** Shot 2 started only after the agent explained what shot 1 had taught it and how it would film a close-up. I reviewed that plan before approving it.
+- **What ships.** The limitations below are known, and accepting them was my call.
 
 > Read what the agent says it did not check, and check that part yourself.
 
